@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+### ELEMNTViewer V2.6.2+
+
+#### Changed
+
+- WpfMaps updated to version 17.5.0
+- Fit Sdk updated to version 21.223.0
+
 ### ELEMNTViewer V2.6.2
 
 #### Changed

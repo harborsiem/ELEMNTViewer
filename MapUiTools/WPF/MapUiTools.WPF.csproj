@@ -1,13 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFramework>net462</TargetFramework>
-        <LangVersion Condition="'$(TargetFramework)'=='net462'">latest</LangVersion>
+        <TargetFramework>net472</TargetFramework>
+        <LangVersion Condition="'$(TargetFramework)'=='net472'">latest</LangVersion>
         <UseWPF>true</UseWPF>
         <RootNamespace>MapControl.UiTools</RootNamespace>
         <AssemblyTitle>XAML Map Control UI Tools Library for WPF</AssemblyTitle>
         <DefineConstants>WPF</DefineConstants>
         <Product>XAML Map Control</Product>
-        <Version>17.2.0</Version>
+        <Version>17.5.0</Version>
         <Authors>Clemens Fischer</Authors>
         <Copyright>Copyright © Clemens Fischer</Copyright>
         <SignAssembly>true</SignAssembly>
@@ -24,7 +24,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="XAML.MapControl.WPF" Version="17.2.0" />
+      <PackageReference Include="XAML.MapControl.WPF" Version="17.5.0" />
     </ItemGroup>
 
 </Project>
